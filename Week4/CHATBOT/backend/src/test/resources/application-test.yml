@@ -1,0 +1,7 @@
+# Used by tests via @ActiveProfiles("test"). Lets tests that start the full Spring context run
+# without a real Google AI Studio key; the model itself is always mocked in the default build.
+spring:
+  ai:
+    google:
+      genai:
+        api-key: test-key-not-real
